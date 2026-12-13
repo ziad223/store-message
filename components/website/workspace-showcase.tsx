@@ -13,10 +13,16 @@ import {
   Zap,
 } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
+import { usePlatformConfig } from "@/lib/platform-config";
 
 export function WorkspaceShowcaseSection({ locale }: { locale: Locale }) {
   const isAr = locale === "ar";
+  const [config] = usePlatformConfig();
   const [view, setView] = useState<"inbox" | "campaigns" | "flows">("inbox");
+
+  if (!config.website.showWorkspaceSection) {
+    return null;
+  }
 
   const tabs = [
     {
@@ -45,14 +51,10 @@ export function WorkspaceShowcaseSection({ locale }: { locale: Locale }) {
             {isAr ? "نظرة من داخل المنصة" : "Inside Your Workspace"}
           </span>
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
-            {isAr
-              ? "واجهة تحكم مصممة لسرعة فريقك اليومية"
-              : "A Command Center Built for High-Velocity Teams"}
+            {isAr ? config.website.workspaceTitleAr : config.website.workspaceTitleEn}
           </h2>
           <p className="mt-3 text-base text-slate-600">
-            {isAr
-              ? "استعرض شكل مساحة العمل التي يدير من خلالها فريقك المحادثات، الحملات، والأتمتة بسلاسة تامة."
-              : "Preview the clean workspace your sales, support, and marketing teams use every day."}
+            {isAr ? config.website.workspaceSubtitleAr : config.website.workspaceSubtitleEn}
           </p>
         </div>
 
@@ -292,6 +294,11 @@ export function WorkspaceShowcaseSection({ locale }: { locale: Locale }) {
 
 export function SecurityAndFinalCta({ locale }: { locale: Locale }) {
   const isAr = locale === "ar";
+  const [config] = usePlatformConfig();
+
+  if (!config.website.showFinalCtaSection) {
+    return null;
+  }
 
   return (
     <section className="py-16 sm:py-20 bg-[#f8faf9]">
@@ -311,15 +318,11 @@ export function SecurityAndFinalCta({ locale }: { locale: Locale }) {
               </div>
 
               <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-                {isAr
-                  ? "جاهز لتحويل واتساب إلى أقوى قناة مبيعات لمتجرك؟"
-                  : "Ready to Turn WhatsApp Into Your #1 Revenue Engine?"}
+                {isAr ? config.website.finalCtaTitleAr : config.website.finalCtaTitleEn}
               </h2>
 
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
-                {isAr
-                  ? "ابدأ خلال دقائق بنفس رقمك الحالي مع صندوق فريق موحد، حملات تسويقية معتمدة، وربط مباشر بمتجرك."
-                  : "Go live in minutes with your existing number, shared team inbox, Meta-approved broadcasts, and storefront sync."}
+                {isAr ? config.website.finalCtaSubtitleAr : config.website.finalCtaSubtitleEn}
               </p>
 
               <div className="mt-6 flex flex-wrap gap-3 text-xs font-semibold text-slate-300">
@@ -343,7 +346,7 @@ export function SecurityAndFinalCta({ locale }: { locale: Locale }) {
                 href="#sandbox"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-7 py-4 text-sm font-extrabold text-slate-950 shadow-xl shadow-emerald-500/25 transition hover:bg-emerald-400 lg:w-auto"
               >
-                <span>{isAr ? "ابدأ تجربتك المجانية الآن" : "Start Your Free Trial"}</span>
+                <span>{isAr ? config.website.finalCtaBtnAr : config.website.finalCtaBtnEn}</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <span className="text-center text-[11px] text-slate-400 lg:text-end">

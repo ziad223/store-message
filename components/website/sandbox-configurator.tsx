@@ -62,6 +62,10 @@ export function SandboxConfigurator({ locale, dict }: SandboxConfiguratorProps) 
 
   const hoursSaved = Math.round(monthlyVolume * 0.0085);
 
+  if (!config.website.showSandboxSection) {
+    return null;
+  }
+
   const industryOptions = sandboxForm.industries.map((item) => ({
     value: item.value,
     label: item.label,
@@ -96,9 +100,11 @@ export function SandboxConfigurator({ locale, dict }: SandboxConfiguratorProps) 
             {sandboxForm.eyebrow}
           </span>
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
-            {sandboxForm.title}
+            {isAr ? config.website.sandboxTitleAr : config.website.sandboxTitleEn}
           </h2>
-          <p className="mt-3 text-base text-slate-600">{sandboxForm.subtitle}</p>
+          <p className="mt-3 text-base text-slate-600">
+            {isAr ? config.website.sandboxSubtitleAr : config.website.sandboxSubtitleEn}
+          </p>
         </div>
 
         <div className="mt-12 grid gap-8 lg:grid-cols-12">

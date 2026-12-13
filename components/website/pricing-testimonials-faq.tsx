@@ -34,9 +34,11 @@ export function PricingSection({ locale, dict }: PricingAndMoreProps) {
             {pricing.eyebrow}
           </span>
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
-            {pricing.title}
+            {isAr ? config.website.pricingTitleAr : config.website.pricingTitleEn}
           </h2>
-          <p className="mt-3 text-base text-slate-600">{pricing.subtitle}</p>
+          <p className="mt-3 text-base text-slate-600">
+            {isAr ? config.website.pricingSubtitleAr : config.website.pricingSubtitleEn}
+          </p>
 
           <div className="mt-7 inline-flex items-center rounded-2xl border border-slate-200 bg-slate-100 p-1.5">
             <button
@@ -160,11 +162,14 @@ export function PricingSection({ locale, dict }: PricingAndMoreProps) {
 }
 
 export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
+  const isAr = locale === "ar";
   const { testimonials, faq } = dict.website;
+  const [config] = usePlatformConfig();
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   return (
     <>
+      {config.website.showTestimonialsSection && (
       <section className="overflow-hidden py-20 bg-[#f8faf9]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
@@ -172,7 +177,7 @@ export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
               {testimonials.eyebrow}
             </span>
             <h2 className="mt-4 text-3xl font-extrabold text-slate-950">
-              {testimonials.title}
+              {isAr ? config.website.testimonialsTitleAr : config.website.testimonialsTitleEn}
             </h2>
           </div>
 
@@ -205,7 +210,9 @@ export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
           </div>
         </div>
       </section>
+      )}
 
+      {config.website.showFaqSection && (
       <section id="faq" className="overflow-hidden py-20 bg-white">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -213,7 +220,7 @@ export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
               {faq.eyebrow}
             </span>
             <h2 className="mt-4 text-3xl font-extrabold text-slate-950">
-              {faq.title}
+              {isAr ? config.website.faqTitleAr : config.website.faqTitleEn}
             </h2>
           </div>
 
@@ -248,6 +255,7 @@ export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
           </div>
         </div>
       </section>
+      )}
 
       <WebsiteFooter locale={locale} dict={dict} />
     </>

@@ -41,6 +41,7 @@ export function WebsiteFooter({
     <footer className="overflow-hidden border-t border-emerald-950/20 bg-[#05120e] text-slate-300">
       <div className="mx-auto max-w-7xl px-4 pt-14 pb-10 sm:px-6 lg:px-8">
         {/* Top App Launch & Trust Strip */}
+        {config.website.showMobileAppsSection && (
         <div className="mb-12 grid items-center gap-6 rounded-3xl border border-white/10 bg-gradient-to-r from-emerald-950/80 via-slate-900/80 to-teal-950/70 p-6 sm:p-8 lg:grid-cols-12">
           <div className="min-w-0 lg:col-span-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/12 px-3 py-1 text-[11px] font-bold text-amber-300">
@@ -102,6 +103,7 @@ export function WebsiteFooter({
             </div>
           </div>
         </div>
+        )}
 
         {/* Main 12-Col Links Grid */}
         <div className="grid gap-10 md:grid-cols-12">
@@ -170,16 +172,18 @@ export function WebsiteFooter({
               <li className="flex items-center gap-2 pt-1 text-xs text-slate-400">
                 <Mail className="h-3.5 w-3.5 text-emerald-400" />
                 <a
-                  href="mailto:support@storemessage.net"
+                  href={`mailto:${config.website.supportEmail || "support@storemessage.net"}`}
                   dir="ltr"
                   className="font-mono transition-colors hover:text-emerald-400"
                 >
-                  support@storemessage.net
+                  {config.website.supportEmail || "support@storemessage.net"}
                 </a>
               </li>
               <li className="flex items-center gap-2 text-xs text-slate-400">
                 <MapPin className="h-3.5 w-3.5 text-emerald-400" />
-                <span>{isAr ? "الرياض، المملكة العربية السعودية" : "Riyadh, Saudi Arabia"}</span>
+                <span>
+                  {isAr ? config.website.footerLocationAr : config.website.footerLocationEn}
+                </span>
               </li>
               <li className="flex items-center gap-1.5 text-[11px] font-semibold text-emerald-400">
                 <CheckCircle2 className="h-3.5 w-3.5" />

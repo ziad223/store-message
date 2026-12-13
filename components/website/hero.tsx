@@ -133,7 +133,7 @@ export function WebsiteHero({ locale, dict }: WebsiteHeroProps) {
                 className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-600/25 transition hover:-translate-y-0.5 hover:brightness-110 sm:w-auto"
               >
                 <Sparkles className="h-4 w-4 text-amber-200" />
-                <span>{hero.primaryCta}</span>
+                <span>{isAr ? w.heroPrimaryCtaAr : w.heroPrimaryCtaEn}</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
 
@@ -142,7 +142,7 @@ export function WebsiteHero({ locale, dict }: WebsiteHeroProps) {
                 className="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-bold text-slate-800 shadow-2xs transition hover:-translate-y-0.5 hover:border-emerald-300 hover:bg-emerald-50/50 sm:w-auto"
               >
                 <PlayCircle className="h-4 w-4 text-emerald-600" />
-                <span>{hero.secondaryCta}</span>
+                <span>{isAr ? w.heroSecondaryCtaAr : w.heroSecondaryCtaEn}</span>
               </a>
             </div>
 
@@ -297,7 +297,9 @@ export function WebsiteHero({ locale, dict }: WebsiteHeroProps) {
 
         {/* Clean Trust Partner Strip */}
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200/80 bg-white/80 px-5 py-3.5 backdrop-blur-sm">
-          <span className="text-xs font-semibold text-slate-500">{hero.trustLabel}</span>
+          <span className="text-xs font-semibold text-slate-500">
+            {isAr ? w.trustLabelAr : w.trustLabelEn}
+          </span>
           <div dir="ltr" className="flex flex-wrap items-center gap-2">
             {["Meta Cloud API", "Salla", "Zid", "Shopify", "Aramex"].map((brand) => (
               <span

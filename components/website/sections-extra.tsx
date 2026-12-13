@@ -128,7 +128,9 @@ export function LiveExamplesSection({
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
             {isAr ? config.website.examplesTitleAr : config.website.examplesTitleEn}
           </h2>
-          <p className="mt-3 text-base text-slate-300">{examples.subtitle}</p>
+          <p className="mt-3 text-base text-slate-300">
+            {isAr ? config.website.examplesSubtitleAr : config.website.examplesSubtitleEn}
+          </p>
         </div>
 
         {/* Rich Industry Selector Cards */}
@@ -389,7 +391,7 @@ export function HowItWorksSection({
               {isAr ? config.website.howItWorksTitleAr : config.website.howItWorksTitleEn}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-              {howItWorks.subtitle}
+              {isAr ? config.website.howItWorksSubtitleAr : config.website.howItWorksSubtitleEn}
             </p>
 
             <div className="mt-8 overflow-hidden rounded-3xl border border-slate-200/90 bg-slate-50 p-3 shadow-sm">
@@ -472,7 +474,9 @@ export function IntegrationsSection({
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
             {isAr ? config.website.integrationsTitleAr : config.website.integrationsTitleEn}
           </h2>
-          <p className="mt-3 text-base text-slate-600">{integrations.subtitle}</p>
+          <p className="mt-3 text-base text-slate-600">
+            {isAr ? config.website.integrationsSubtitleAr : config.website.integrationsSubtitleEn}
+          </p>
         </div>
 
         <div className="mt-12 grid items-center gap-8 lg:grid-cols-12">
@@ -555,7 +559,9 @@ export function ComparisonSection({
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
             {isAr ? config.website.comparisonTitleAr : config.website.comparisonTitleEn}
           </h2>
-          <p className="mt-3 text-base text-slate-600">{comparison.subtitle}</p>
+          <p className="mt-3 text-base text-slate-600">
+            {isAr ? config.website.comparisonSubtitleAr : config.website.comparisonSubtitleEn}
+          </p>
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">

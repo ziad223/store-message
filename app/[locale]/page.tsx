@@ -20,6 +20,7 @@ import {
   WorkspaceShowcaseSection,
 } from "@/components/website/workspace-showcase";
 import { FloatingAssistant } from "@/components/website/floating-assistant";
+import { PromoBanner } from "@/components/website/promo-banner";
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
@@ -50,6 +51,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <WebsiteNavbar locale={locale} dict={dict} />
+      <PromoBanner locale={locale} />
       <main>
         <WebsiteHero locale={locale} dict={dict} />
         <CapabilitiesShowcase locale={locale} dict={dict} />
