@@ -116,12 +116,18 @@ export function LoginClient({ locale }: { locale: Locale }) {
               />
             )}
 
-            <div className="rounded-2xl border border-slate-100 bg-slate-50 p-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-slate-100 bg-slate-50 p-3">
               <ToggleSwitch
                 checked={remember}
                 onChange={setRemember}
                 label={isAr ? "إبقاء الجلسة نشطة على هذا الجهاز" : "Keep me signed in on this device"}
               />
+              <Link
+                href={`/${locale}/forgot-password`}
+                className="text-xs font-bold text-emerald-700 hover:underline"
+              >
+                {isAr ? "هل نسيت كلمة المرور؟" : "Forgot password?"}
+              </Link>
             </div>
 
             <button
