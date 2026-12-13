@@ -96,9 +96,9 @@ export function WorkspaceShowcaseSection({ locale }: { locale: Locale }) {
           </div>
 
           {/* Interactive Preview Content */}
-          <div className="p-6 sm:p-8">
+          <div className="p-4 sm:p-8">
             {view === "inbox" && (
-              <div className="grid gap-5 lg:grid-cols-12">
+              <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
                 <div className="min-w-0 space-y-2.5 lg:col-span-4">
                   {[
                     {
@@ -141,7 +141,7 @@ export function WorkspaceShowcaseSection({ locale }: { locale: Locale }) {
                   ))}
                 </div>
 
-                <div className="flex min-w-0 flex-col justify-between rounded-2xl border border-slate-200 bg-[#f8faf9] p-5 lg:col-span-5">
+                <div className="flex min-w-0 flex-col justify-between rounded-2xl border border-slate-200 bg-[#f8faf9] p-4 sm:p-5 lg:col-span-5">
                   <div className="space-y-3">
                     <div className="max-w-[85%] rounded-2xl bg-white p-3 text-xs text-slate-700 shadow-2xs ring-1 ring-slate-200/60">
                       {isAr
@@ -303,7 +303,7 @@ export function SecurityAndFinalCta({ locale }: { locale: Locale }) {
   return (
     <section className="py-16 sm:py-20 bg-[#f8faf9]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[36px] bg-gradient-to-br from-[#071713] via-[#09221b] to-[#05120e] p-8 text-white shadow-2xl sm:p-14">
+        <div className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#071713] via-[#09221b] to-[#05120e] p-5 text-white shadow-2xl sm:rounded-[36px] sm:p-14">
           <div className="pointer-events-none absolute -top-24 end-0 h-72 w-72 rounded-full bg-emerald-500/20 blur-3xl" />
 
           <div className="relative grid items-center gap-8 lg:grid-cols-12">

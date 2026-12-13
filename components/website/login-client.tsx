@@ -29,25 +29,25 @@ export function LoginClient({ locale }: { locale: Locale }) {
 
   return (
     <div className="min-h-screen bg-[#f4f7f5] bg-grid-emerald flex flex-col justify-between p-4 sm:p-6">
-      <header className="mx-auto flex w-full max-w-6xl items-center justify-between py-2">
+      <header className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-2 py-2">
         <BrandLogo locale={locale} />
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2">
           <LanguageSwitcher
             locale={locale}
             label={isAr ? "English" : "العربية"}
           />
           <Link
             href={`/${locale}`}
-            className="rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50"
+            className="rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 sm:px-3.5"
           >
             {isAr ? "العودة للموقع" : "Back to Website"}
           </Link>
         </div>
       </header>
 
-      <main className="mx-auto my-8 grid w-full max-w-5xl items-center gap-8 rounded-[36px] border border-slate-200/90 bg-white/95 p-6 shadow-2xl shadow-emerald-950/10 backdrop-blur-xl sm:p-10 lg:grid-cols-12">
+      <main className="mx-auto my-4 grid w-full max-w-5xl items-center gap-8 rounded-[28px] border border-slate-200/90 bg-white/95 p-4 shadow-2xl shadow-emerald-950/10 backdrop-blur-xl sm:my-8 sm:rounded-[36px] sm:p-10 lg:grid-cols-12">
         {/* Left Auth Form */}
-        <div className="lg:col-span-6">
+        <div className="min-w-0 lg:col-span-6">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-600/20">
             <ShieldCheck className="h-3.5 w-3.5" />
             {isAr ? "دخول آمن لمساحة عمل متجرك" : "Secure Workspace Sign In"}

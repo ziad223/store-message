@@ -26,7 +26,7 @@ export function WebsiteNavbar({ locale, dict }: WebsiteNavbarProps) {
           {isAr ? config.website.announcementAr : config.website.announcementEn}
         </div>
       )}
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 sm:py-3.5 lg:px-8">
         <BrandLogo locale={locale} subtitle={dict.meta.brandTagline} />
 
         <nav className="hidden items-center gap-6 xl:gap-7 lg:flex">

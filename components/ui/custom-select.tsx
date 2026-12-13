@@ -92,7 +92,7 @@ export function CustomSelect({
       }`;
 
   return (
-    <div ref={containerRef} className="relative w-full">
+    <div ref={containerRef} className="relative min-w-0 w-full">
       {label && (
         <label
           className={`mb-1.5 block text-xs font-semibold tracking-wide ${
@@ -156,7 +156,7 @@ export function CustomSelect({
 
       {open && (
         <div
-          className={`absolute z-50 mt-2 w-full min-w-[220px] overflow-hidden rounded-2xl border p-1.5 shadow-2xl backdrop-blur-xl transition-all ${
+          className={`absolute z-50 mt-2 w-full min-w-0 sm:min-w-[220px] overflow-hidden rounded-2xl border p-1.5 shadow-2xl backdrop-blur-xl transition-all ${
             dark
               ? "border-white/15 bg-slate-900/95 text-slate-100 shadow-black/60"
               : "border-slate-200/90 bg-white/95 text-slate-900 shadow-emerald-950/10"
@@ -301,7 +301,7 @@ export function MultiSelect({
   };
 
   return (
-    <div ref={containerRef} className="relative w-full">
+    <div ref={containerRef} className="relative min-w-0 w-full">
       {label && (
         <label
           className={`mb-1.5 block text-xs font-semibold ${

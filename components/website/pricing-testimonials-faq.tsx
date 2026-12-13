@@ -40,7 +40,7 @@ export function PricingSection({ locale, dict }: PricingAndMoreProps) {
             {isAr ? config.website.pricingSubtitleAr : config.website.pricingSubtitleEn}
           </p>
 
-          <div className="mt-7 inline-flex items-center rounded-2xl border border-slate-200 bg-slate-100 p-1.5">
+          <div className="mt-7 inline-flex flex-wrap items-center justify-center rounded-2xl border border-slate-200 bg-slate-100 p-1.5">
             <button
               type="button"
               onClick={() => setAnnual(false)}
@@ -80,7 +80,7 @@ export function PricingSection({ locale, dict }: PricingAndMoreProps) {
             return (
               <div
                 key={plan.id}
-                className={`relative flex flex-col justify-between rounded-[28px] p-7 transition-transform duration-300 hover:-translate-y-1 ${
+                className={`relative flex min-w-0 flex-col justify-between rounded-[28px] p-5 transition-transform duration-300 hover:-translate-y-1 sm:p-7 ${
                   isFeatured
                     ? "border-2 border-emerald-500 bg-[#071713] text-white shadow-2xl shadow-emerald-950/25"
                     : "border border-slate-200 bg-slate-50/60 text-slate-900"
@@ -185,10 +185,10 @@ export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
             {testimonials.items.map((item) => (
               <div
                 key={item.author}
-                className="flex flex-col justify-between rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm"
+                className="flex min-w-0 flex-col justify-between rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm sm:p-6"
               >
                 <div>
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <Quote className="h-6 w-6 text-emerald-500/60" />
                     <span className="rounded-full bg-emerald-50 px-3 py-1 font-mono text-[11px] font-bold text-emerald-700">
                       {item.metric}
@@ -235,7 +235,7 @@ export function TestimonialsAndFaq({ dict, locale }: PricingAndMoreProps) {
                   <button
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-start text-sm font-bold text-slate-900 cursor-pointer"
+                    className="flex w-full items-center justify-between gap-3 px-4 py-4 text-start text-sm font-bold text-slate-900 sm:gap-4 sm:px-5 cursor-pointer"
                   >
                     <span>{item.q}</span>
                     <ChevronDown

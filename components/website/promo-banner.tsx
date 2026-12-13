@@ -49,7 +49,7 @@ export function PromoBanner({ locale }: { locale: Locale }) {
             </div>
           )}
 
-          <div className="space-y-3 p-6 sm:p-7">
+          <div className="space-y-3 p-4 sm:p-7">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 px-3 py-1 text-[11px] font-bold text-amber-300 ring-1 ring-amber-400/30">
               <Sparkles className="h-3.5 w-3.5" />
               <span>{tag}</span>
@@ -88,8 +88,8 @@ export function PromoBanner({ locale }: { locale: Locale }) {
 
   return (
     <div className="border-b border-emerald-950/15 bg-gradient-to-r from-[#071713] via-[#0b271f] to-[#071713] text-white">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-        <div className="flex min-w-0 flex-1 items-center gap-3">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2.5 px-3 py-2.5 sm:flex-nowrap sm:gap-3 sm:px-6 sm:py-3 lg:px-8">
+        <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:gap-3">
           {w.promoBannerImage ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -118,10 +118,10 @@ export function PromoBanner({ locale }: { locale: Locale }) {
           </div>
         </div>
 
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <a
             href={href}
-            className="inline-flex items-center gap-1 rounded-xl bg-emerald-500 px-3.5 py-2 text-[11px] font-extrabold text-slate-950 transition hover:bg-emerald-400 whitespace-nowrap"
+            className="inline-flex items-center gap-1 rounded-xl bg-emerald-500 px-3 py-1.5 text-[11px] font-extrabold text-slate-950 transition hover:bg-emerald-400 sm:px-3.5 sm:py-2 whitespace-nowrap"
           >
             <span>{cta}</span>
             <ArrowUpRight className="h-3.5 w-3.5" />

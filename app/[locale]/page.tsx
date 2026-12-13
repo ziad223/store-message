@@ -45,7 +45,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   };
 
   return (
-    <div className="min-h-screen bg-[#f8faf9] text-slate-950">
+    <div className="min-h-screen overflow-x-clip bg-[#f8faf9] text-slate-950">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

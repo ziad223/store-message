@@ -73,7 +73,7 @@ export default async function TermsPage({
       ];
 
   return (
-    <div className="min-h-screen bg-[#f8faf9] text-slate-950 flex flex-col">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-[#f8faf9] text-slate-950">
       <WebsiteNavbar locale={locale} dict={dict} />
 
       <main className="flex-1 py-14 sm:py-20">

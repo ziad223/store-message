@@ -180,7 +180,7 @@ export function LiveExamplesSection({
         </div>
 
         {/* Interactive Split Showcase */}
-        <div className="mt-8 grid items-center gap-8 rounded-[32px] border border-white/12 bg-slate-900/75 p-6 backdrop-blur-xl sm:p-10 lg:grid-cols-12">
+        <div className="mt-8 grid grid-cols-1 items-center gap-8 rounded-[28px] border border-white/12 bg-slate-900/75 p-4 backdrop-blur-xl sm:rounded-[32px] sm:p-10 lg:grid-cols-12">
           {/* Left Narrative, Automation Pipeline & Studio Visual */}
           <div className="min-w-0 space-y-6 lg:col-span-6">
             <div>
@@ -346,7 +346,7 @@ export function LiveExamplesSection({
                   placeholder={
                     isAr ? "اكتب رسالة لتجربة الرد الفوري..." : "Type a message to test reply..."
                   }
-                  className="flex-1 rounded-full bg-white px-3.5 py-2 text-xs text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/30"
+                  className="min-w-0 flex-1 rounded-full bg-white px-3.5 py-2 text-xs text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/30"
                 />
                 <button
                   type="submit"
@@ -414,7 +414,7 @@ export function HowItWorksSection({
                 <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-slate-950 font-mono text-lg font-extrabold text-emerald-400 shadow-md transition-transform group-hover:scale-105">
                   {step.number}
                 </div>
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="text-lg font-extrabold text-slate-950">
                       {step.title}
@@ -564,9 +564,9 @@ export function ComparisonSection({
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
-          <div className="rounded-[28px] border border-rose-200/80 bg-rose-50/40 p-7">
-            <div className="flex items-center justify-between gap-2">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="min-w-0 rounded-[28px] border border-rose-200/80 bg-rose-50/40 p-5 sm:p-7">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-lg font-extrabold text-slate-900">
                 {comparison.legacyTitle}
               </h3>
@@ -585,8 +585,8 @@ export function ComparisonSection({
             </ul>
           </div>
 
-          <div className="rounded-[28px] border-2 border-emerald-500 bg-[#071713] p-7 text-white shadow-xl">
-            <div className="flex items-center justify-between gap-2">
+          <div className="min-w-0 rounded-[28px] border-2 border-emerald-500 bg-[#071713] p-5 text-white shadow-xl sm:p-7">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-lg font-extrabold text-white">
                 {comparison.modernTitle}
               </h3>

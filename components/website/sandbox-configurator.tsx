@@ -107,11 +107,11 @@ export function SandboxConfigurator({ locale, dict }: SandboxConfiguratorProps) 
           </p>
         </div>
 
-        <div className="mt-12 grid gap-8 lg:grid-cols-12">
+        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Form Card */}
           <form
             onSubmit={handleSubmit}
-            className="min-w-0 rounded-[32px] border border-slate-200/90 bg-white/95 p-5 shadow-2xl shadow-emerald-950/5 backdrop-blur-xl sm:p-8 lg:col-span-7"
+            className="min-w-0 rounded-[28px] border border-slate-200/90 bg-white/95 p-4 shadow-2xl shadow-emerald-950/5 backdrop-blur-xl sm:rounded-[32px] sm:p-8 lg:col-span-7"
           >
             <div className="grid gap-5 sm:grid-cols-2">
               <PrecisionInput
@@ -178,7 +178,7 @@ export function SandboxConfigurator({ locale, dict }: SandboxConfiguratorProps) 
 
             {/* Volume Interactive Slider */}
             <div className="mt-6 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <label className="text-xs font-semibold text-slate-700">
                   {sandboxForm.fields.monthlyVolume}
                 </label>
@@ -268,8 +268,8 @@ export function SandboxConfigurator({ locale, dict }: SandboxConfiguratorProps) 
 
           {/* Live Dynamic Recommendation Summary Card */}
           <div className="min-w-0 lg:col-span-5">
-            <div className="sticky top-24 overflow-hidden rounded-[32px] border border-emerald-950/15 bg-[#071713] p-6 text-white shadow-2xl sm:p-8">
-              <div className="flex items-center justify-between">
+            <div className="sticky top-24 overflow-hidden rounded-[28px] border border-emerald-950/15 bg-[#071713] p-5 text-white shadow-2xl sm:rounded-[32px] sm:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <div className="text-xs font-semibold text-emerald-400">
                     {sandboxForm.previewCardTitle}

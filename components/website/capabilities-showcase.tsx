@@ -76,7 +76,7 @@ export function CapabilitiesShowcase({ locale, dict }: CapabilitiesShowcaseProps
           })}
         </div>
 
-        <div className="mt-8 grid items-center gap-8 rounded-[32px] border border-slate-200/80 bg-white p-5 shadow-xl shadow-slate-200/40 sm:p-10 lg:grid-cols-12">
+        <div className="mt-8 grid items-center gap-8 rounded-[28px] border border-slate-200/80 bg-white p-4 shadow-xl shadow-slate-200/40 sm:rounded-[32px] sm:p-10 lg:grid-cols-12">
           <div className="min-w-0 lg:col-span-6">
             <span className="inline-flex items-center rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-700">
               {current.badge}
@@ -97,7 +97,7 @@ export function CapabilitiesShowcase({ locale, dict }: CapabilitiesShowcaseProps
               ))}
             </ul>
 
-            <div className="mt-8 inline-flex items-center gap-4 rounded-2xl border border-emerald-200/80 bg-gradient-to-r from-emerald-50 to-teal-50/60 px-5 py-4">
+            <div className="mt-8 inline-flex flex-wrap items-center gap-3 rounded-2xl border border-emerald-200/80 bg-gradient-to-r from-emerald-50 to-teal-50/60 px-4 py-3.5 sm:gap-4 sm:px-5 sm:py-4">
               <div className="font-mono text-2xl font-extrabold text-emerald-700 sm:text-3xl">
                 {current.statValue}
               </div>
